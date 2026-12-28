@@ -12,8 +12,8 @@
 
 ### 1. 百度网盘（推荐）
 
-**链接：** <https://pan.baidu.com/s/17n87CalYhqix9y0Pe4ZTqA?pwd=hybs>  
-**提取码：** `hybs`
+**链接：** <https://pan.baidu.com/s/1SVv4Yt2mxML4C_2CoVG9RA?pwd=efg4>  
+**提取码：** `efg4`
 
 ### 2. GitHub Releases
 
